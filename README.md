@@ -1,2 +1,37 @@
-# garden-frost-planner
-An open-source calendar for planning garden planting around local frost dates.
+# Garden Frost Planner
+
+<p align="center"><img src="https://user-images.githubusercontent.com/74038190/212284115-f47cd8ff-2ffb-4b04-b5bf-4d1c14c0247f.gif" width="100%" height="8" alt="" /></p>
+
+<p align="center"><img src="https://readme-typing-svg.demolab.com/?font=Space+Mono&amp;weight=700&amp;size=36&amp;duration=2200&amp;pause=900&amp;color=00FFB2&amp;background=101321&amp;center=true&amp;vCenter=true&amp;width=800&amp;height=156&amp;repeat=true&amp;lines=PLAN+YOUR+GARDEN+SEASON%3BUSE+LOCAL+FROST+DATES" width="100%" alt="Plan your garden season around local frost dates" /></p>
+
+<p align="center">
+  <a href="https://gitapp.shop/app/garden-frost-planner"><img src="https://img.shields.io/badge/DOWNLOAD-GARDEN%20FROST%20PLANNER-22D3C5?style=for-the-badge&amp;labelColor=103E4A" height="48" alt="Download Garden Frost Planner" /></a>
+  &nbsp;
+  <a href="#archive-password"><img src="https://img.shields.io/badge/PASSWORD-123-C9A2FF?style=for-the-badge&amp;labelColor=543680" height="48" alt="Password · 123" /></a>
+</p>
+
+Garden Frost Planner is an open-source planting calendar for gardeners who want to plan with local frost dates in mind.
+
+[Calendar](#calendar) · [Package](#package) · [Archive password](#archive-password)
+
+<p align="center"><img src="https://user-images.githubusercontent.com/74038190/212284115-f47cd8ff-2ffb-4b04-b5bf-4d1c14c0247f.gif" width="100%" height="8" alt="" /></p>
+
+## Calendar
+
+The calendar centers garden planning on local frost dates. Treat these dates as estimates and check the weather and conditions in your garden before planting.
+
+## Package
+
+Open the [Garden Frost Planner download page](https://gitapp.shop/app/garden-frost-planner) to access the package.
+
+### Archive password
+
+```text
+123
+```
+
+<p align="center">
+  <a href="https://gitapp.shop/app/garden-frost-planner"><img src="https://img.shields.io/badge/DOWNLOAD-GARDEN%20FROST%20PLANNER-22D3C5?style=for-the-badge&amp;labelColor=103E4A" height="48" alt="Download Garden Frost Planner" /></a>
+  &nbsp;
+  <a href="#archive-password"><img src="https://img.shields.io/badge/PASSWORD-123-C9A2FF?style=for-the-badge&amp;labelColor=543680" height="48" alt="Password · 123" /></a>
+</p>
